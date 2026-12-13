@@ -52,7 +52,7 @@ export default function useAuthForm(mode: AuthMode): UseAuthFormReturn {
           // Save the JWT for subsequent authentication checks.
           // Cookie expiry is measured in days, so 1 / 24 means one hour.
           // Strict SameSite limits when browsers send this cookie across sites.
-          Cookies.set("jwt-authorization", response.data.token, {
+          Cookies.set("jwt-authentication", response.data.token, {
             sameSite: "strict",
             expires: 1 / 24,
           });
